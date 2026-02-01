@@ -34,3 +34,5 @@ coverage
 
 # Drizzle
 packages/db/drizzle
+
+/generated/prisma
